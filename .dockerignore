@@ -1,0 +1,25 @@
+# Exclude compiled classes and build artifacts
+# target/  <- Commented out to allow Docker access to built JAR
+
+# IDE files
+.idea/
+.vscode/
+.settings/
+.classpath
+.project
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Documentation
+README.md
+HELP.md
+
+# Docker files
+Dockerfile
+.dockerignore
